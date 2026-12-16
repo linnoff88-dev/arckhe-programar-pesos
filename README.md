@@ -1,6 +1,6 @@
 # programar-pesos
 
-[![Programar nos pesos](guia/assets/banner.jpg)](https://inematds.github.io/programar-pesos/guia/)
+[![Programar nos pesos](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-programar-pesos/guia/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -14,12 +14,12 @@ experimento de Mark Kashef (dez/2026), em que três IAs editaram o Qwen3-1.7B. P
 
 ## 📖 Guia de uso
 
-Guia completo (landing + explicação): **https://inematds.github.io/programar-pesos/guia/**
+Guia completo (landing + explicação): **https://linnoff88-dev.github.io/arckhe-programar-pesos/guia/**
 
 Para começar sem ler código, cole isto no Claude Code ou no Codex:
 
 ```text
-Leia o repositório https://github.com/inematds/programar-pesos (o README e o experimento/RESULTADOS.md). Me explique em linguagem simples o que é programar nos pesos e o que este kit faz. Não instale nada antes do meu sim. Com o meu sim: baixe o kit numa pasta minha, instale o numpy, rode os dois brinquedos (brinquedo/paridade_a_mao.py e brinquedo/habito_a_mao.py) e os testes, e me explique cada linha do resultado. Depois, cada vez que eu colar um texto, dê a nota de "cara de IA" com o arena/nota_texto.py e me diga o que pesou. Não baixe nenhum modelo de IA (a fase 2 do kit) sem eu pedir.
+Leia o repositório https://github.com/linnoff88-dev/arckhe-programar-pesos (o README e o experimento/RESULTADOS.md). Me explique em linguagem simples o que é programar nos pesos e o que este kit faz. Não instale nada antes do meu sim. Com o meu sim: baixe o kit numa pasta minha, instale o numpy, rode os dois brinquedos (brinquedo/paridade_a_mao.py e brinquedo/habito_a_mao.py) e os testes, e me explique cada linha do resultado. Depois, cada vez que eu colar um texto, dê a nota de "cara de IA" com o arena/nota_texto.py e me diga o que pesou. Não baixe nenhum modelo de IA (a fase 2 do kit) sem eu pedir.
 ```
 
 ---
@@ -42,7 +42,7 @@ Leia o repositório https://github.com/inematds/programar-pesos (o README e o ex
 nada pago; os brinquedos não baixam modelo.
 
 ```bash
-git clone https://github.com/inematds/programar-pesos && cd programar-pesos
+git clone https://github.com/linnoff88-dev/arckhe-programar-pesos && cd programar-pesos
 pip install numpy
 python3 brinquedo/paridade_a_mao.py      # 100% nas 65.536 entradas de 16 bits, 0 disparos sem gatilho
 python3 brinquedo/habito_a_mao.py        # vício 45% -> 0%, respostas normais 99,8% iguais
@@ -93,4 +93,4 @@ A ideia de programação no espaço de pesos vem do artigo *Sparks of Weight-Spa
 Teoh, Alex Zhang e Omar Khattab, MIT CSAIL, nov/2026). O experimento com três IAs no Qwen3-1.7B foi feito e publicado
 por Mark Kashef (dez/2026). O código deste kit é nosso.
 
-Licença MIT. Conteúdo aberto e gratuito no [inema.club](https://inema.club).
+Licença MIT. Conteúdo aberto e gratuito no [arckhe](https://arckhe).

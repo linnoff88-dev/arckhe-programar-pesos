@@ -1,6 +1,6 @@
 # programar-pesos
 
-[![Programming in the weights](guia/assets/banner-en.jpg)](https://inematds.github.io/programar-pesos/guia/en/)
+[![Programming in the weights](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-programar-pesos/guia/en/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -14,12 +14,12 @@ of Mark Kashef’s experiment (Dec/2026), in which three AIs edited Qwen3-1.7B. 
 
 ## 📖 User guide
 
-Read the full guide (landing page and explanation) at **https://inematds.github.io/programar-pesos/guia/en/**.
+Read the full guide (landing page and explanation) at **https://linnoff88-dev.github.io/arckhe-programar-pesos/guia/en/**.
 
 To get started without reading code, paste this into Claude Code or Codex:
 
 ```text
-Read the repository at https://github.com/inematds/programar-pesos (the README and experimento/RESULTADOS.md). Explain in plain language what weight-space programming is and what this kit does. Don’t install anything until I say yes. Once I say yes, download the kit into a folder of mine, install numpy, run the two toy examples (brinquedo/paridade_a_mao.py and brinquedo/habito_a_mao.py) and the tests, and explain each line of the output. After that, each time I paste some text, use arena/nota_texto.py to score how AI-written it sounds and tell me what affected the score. Don’t download any AI model (phase 2 of the kit) unless I ask.
+Read the repository at https://github.com/linnoff88-dev/arckhe-programar-pesos (the README and experimento/RESULTADOS.md). Explain in plain language what weight-space programming is and what this kit does. Don’t install anything until I say yes. Once I say yes, download the kit into a folder of mine, install numpy, run the two toy examples (brinquedo/paridade_a_mao.py and brinquedo/habito_a_mao.py) and the tests, and explain each line of the output. After that, each time I paste some text, use arena/nota_texto.py to score how AI-written it sounds and tell me what affected the score. Don’t download any AI model (phase 2 of the kit) unless I ask.
 ```
 
 ---
@@ -41,7 +41,7 @@ Read the repository at https://github.com/inematds/programar-pesos (the README a
 **Prerequisites** — Python 3.8+ and numpy. Tested on Linux with Python 3.12.3 and numpy 2.4.3 on Dec 15, 2026. The toy examples run without a GPU, cost nothing, and download no models.
 
 ```bash
-git clone https://github.com/inematds/programar-pesos && cd programar-pesos
+git clone https://github.com/linnoff88-dev/arckhe-programar-pesos && cd programar-pesos
 pip install numpy
 python3 brinquedo/paridade_a_mao.py      # 100% on all 65,536 16-bit inputs, 0 activations without the trigger
 python3 brinquedo/habito_a_mao.py        # unwanted habit 45% -> 0%, 99.8% of normal responses unchanged
@@ -93,4 +93,4 @@ The idea of weight-space programming comes from the paper *Sparks of Weight-Spac
 Teoh, Alex Zhang, and Omar Khattab, MIT CSAIL, Nov/2026). Mark Kashef ran and published the experiment with three AIs
 on Qwen3-1.7B (Dec/2026). We wrote the code for this kit.
 
-MIT License. Free and open content at [inema.club](https://inema.club).
+MIT License. Free and open content at [arckhe](https://arckhe).
